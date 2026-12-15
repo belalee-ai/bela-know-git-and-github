@@ -1,6 +1,10 @@
+<p align="center">
+  <strong>简体中文</strong> · <a href="./README.en.md">English</a>
+</p>
+
 # Bela Live · 文科生也能懂的 Git & GitHub
 
-> **李贝拉Bela · AI 大白话** 90 分钟互动直播课网页 —— 纯本地离线运行，双击 `index.html` 即可开讲与实操。
+> **李贝拉Bela · AI 大白话** 90 分钟互动直播课网页 —— 100% 纯本地离线运行，下载后双击 `index.html` 即可开讲与实操。
 
 ![Bela Live 互动直播课首页总览](docs/images/desktop.jpg)
 
@@ -8,7 +12,7 @@
 
 **Bela Live** 就是为 **0 代码基础、正在用 AI Agent 做项目** 的同学打造的互动教学桌面：没有枯燥 PPT，也没有服务器依赖。从网友最常问的 4 个真实痛点出发，用马卡龙便利贴与无框色块流程图，一步步带你打通 **Git 本地版本管理 → AI 改崩一秒退回 → 四区透视图与命令流转 → 分支开发与合并 → 零命令行上手 → 求职作品集表达**。
 
-**[下载完整项目 ZIP][main-zip]**　·　[浏览首页源码](index.html)　·　[查看完整提交记录][commits-url]　·　[查看演示分支 `feat/readme-showcase`][branch-url]
+**[下载完整项目 ZIP ↗][main-zip]**　·　[3 步离线打开](#五本地离线运行双屏提词与快捷键)　·　[实拍界面一览](#二全新改版界面一览6-大核心页面实拍)　·　[更新记录](#四真实改动与迭代记录更新记录与分支演示)　·　[查看演示分支 `feat/readme-showcase`][branch-url]
 
 ---
 
@@ -17,7 +21,7 @@
 1. [这个项目是怎么一步步做出来的？（完整搭建与迭代流程）](#一这个项目是怎么一步步做出来的完整搭建与迭代流程)
 2. [全新改版界面一览（6 大核心页面实拍）](#二全新改版界面一览6-大核心页面实拍)
 3. [90 分钟 6 大课程模块与直播间专属功能](#三90-分钟-6-大课程模块与直播间专属功能)
-4. [真实改动与迭代记录（Changelog & 分支演示）](#四真实改动与迭代记录changelog--分支演示)
+4. [真实改动与迭代记录（更新记录与分支演示）](#四真实改动与迭代记录更新记录与分支演示)
 5. [本地离线运行、双屏提词与快捷键](#五本地离线运行双屏提词与快捷键)
 
 ---
@@ -106,13 +110,14 @@ flowchart LR
 
 ---
 
-## 四、真实改动与迭代记录（Changelog & 分支演示）
+## 四、真实改动与迭代记录（更新记录与分支演示）
 
 你可以直接点击下方的 **Commit 编号**，在 GitHub 上逐行查看每一次真实修改，感受「小步提交 + 清晰备注」在实际项目里长什么样：
 
 | 阶段 / 版本 | 提交编号 | 所属分支 | 本次改动做了什么 |
 | :--- | :---: | :---: | :--- |
-| **v2.2 展示页与分支示范** | *本分支合并提交* | `feat/readme-showcase` → `main` | 新建独立分支，补充完整项目搭建与迭代流程图（Mermaid）、替换 7 张新版 1920×1080 实拍截图、整理真实 Changelog，并保留演示分支供直播展示分叉与合并过程。 |
+| **v2.3 中英文双语文档与 AI 上手入口** | *当前提交* | `main` | 新增完整英文版 [README.en.md](./README.en.md) 与顶部中英文切换，补充 AI Agent 一句话拉取打开方式并完善仓库简介。 |
+| **v2.2 展示页与分支示范** | [`43a22b6`](https://github.com/belalee-ai/bela-know-git-and-github/commit/43a22b6) | `feat/readme-showcase` → `main` | 新建独立分支，补充完整项目搭建与迭代流程图（Mermaid）、替换 7 张新版 1920×1080 实拍截图、整理真实更新记录，并保留演示分支供直播展示分叉与合并过程。 |
 | **v2.1 视觉去绿与编辑部配色** | [`e4430a7`](https://github.com/belalee-ai/bela-know-git-and-github/commit/e4430a7) | `main` | 彻底清除内嵌 SVG 流程图中的淡绿残留，全站色块统一为暖燕麦米、编辑部浅粉、暖陶红、雾霾蓝与淡丁香紫。 |
 | **v2.0.1 调色盘升级** | [`87566e2`](https://github.com/belalee-ai/bela-know-git-and-github/commit/87566e2) | `main` | 替换默认 AI 黄绿渐变色，优化首页便利贴、流程图色块与总结卡的对比度与杂志感排版。 |
 | **v2.0 课程体系大改版** | [`7671ce8`](https://github.com/belalee-ai/bela-know-git-and-github/commit/7671ce8) | `main` | 全面重构 6 大模块：第 1 节加入网友 4 大提问墙与 Git/GitHub 官方 Logo；第 3 节拆分为两页并新增四区透视图与 AI 个人主页 Diff 沙盘；第 5 节改为 AI Agent 工具 + GitHub 网页端并重写 `.gitignore`；新增直播计时器与每节 📸 总结卡。 |
@@ -130,6 +135,18 @@ flowchart LR
 1. **[下载并解压完整项目 ZIP][main-zip]**（或使用 `git clone https://github.com/belalee-ai/bela-know-git-and-github.git`）。
 2. 进入解压后的文件夹，直接 **双击 `index.html`** 在浏览器中打开（100% 纯离线，无需 `npm install`，也无需启动任何服务器）。
 3. **双屏直播提词**：按键盘 `N`（或直接双击 `notes.html`）可在第二块屏幕打开主讲提词卡；主屏画布为 `1920 × 1080`，右下角 `400 × 300` 区域已自动避让摄像头。
+
+<details>
+<summary><strong>一句话让 AI 助手帮你下载并打开</strong></summary>
+
+把下面这段发给 Claude Code、Codex、Cursor、Antigravity 或 Gemini CLI：
+
+```text
+请帮我克隆 https://github.com/belalee-ai/bela-know-git-and-github.git 到本地，
+并用浏览器打开根目录的 index.html（无需安装依赖或起服务）。
+```
+
+</details>
 
 ### 课堂快捷键速查
 
